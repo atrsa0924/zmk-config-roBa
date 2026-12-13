@@ -27,15 +27,7 @@
             key-positions = <4 2>;
         };
 
-        shift {
-            bindings = <&kp LEFT_SHIFT>;
-            key-positions = <38 41>;
-        };
 
-        control {
-            bindings = <&kp LEFT_CONTROL>;
-            key-positions = <40 39>;
-        };
 
         click1_Ons {
             bindings = <&mkp MB1>;
@@ -85,9 +77,9 @@
 
         Default_layer_OSKEY_US {
             bindings = <
-&kp Q           &kp L         &kp COMMA     &kp U             &kp PERIOD                                                  &kp G         &kp Z  &kp D  &kp J  &kp B
-&kp F           &kp V         &kp I         &kp A             &kp E       &kp PRINTSCREEN      &kp MINUS                  &kp K         &kp S  &kp T  &kp N  &kp H
-&kp LEFT_SHIFT  &kp X         &kp C         &kp O             &kp SLASH   &kp SEMICOLON        &kp SQT                    &kp M         &kp Y  &kp R  &kp W  &kp P
+&kp Q               &kp L  &kp Y      &kp F  &kp SLASH                                    &kp B  &kp G  &kp Z  &kp D  &kp J
+&kp E               &kp U  &kp I      &kp A  &kp O       &none          &kp SQT          &kp H  &kp K  &kp S  &kp T  &kp N
+&mt LEFT_SHIFT X    &kp V  &kp COMMA  &kp C  &kp PERIOD  &kp SEMICOLON  &kp EQUAL        &kp P  &kp M  &kp R  &kp W  &kp MINUS
 &kp LCTRL       &kp LEFT_WIN  &kp LEFT_ALT  &lt 2 LANGUAGE_2  &kp SPACE   &kp BACKSPACE        &lt_to_layer_0 1 INT_KANA  &kp KP_ENTER                       &to 4
             >;
 
@@ -97,7 +89,7 @@
         FUNCTION_Number {
             bindings = <
 &kp ESC  &kp F1  &kp F2   &kp F3   &kp F4                       &kp TILDE             &kp N7        &kp N8        &kp N9        &kp MINUS
-&none    &kp F5  &kp F6   &kp F7   &kp F8   &trans      &none   &kp LEFT_PARENTHESIS  &kp NUMBER_4  &kp NUMBER_5  &kp N6        &kp SLASH
+&none    &kp F5  &kp F6   &kp F7   &kp F8   &kp PRINTSCREEN  &none   &kp LEFT_PARENTHESIS  &kp NUMBER_4  &kp NUMBER_5  &kp N6        &kp SLASH
 &none    &kp F9  &kp F10  &kp F11  &kp F12  &none       &none   &kp NUMBER_0          &kp NUMBER_1  &kp NUMBER_2  &kp NUMBER_3  &kp DOT
 &none    &none   &none    &trans   &trans   &trans      &trans  &trans                                                          &none
             >;
@@ -151,9 +143,9 @@
 
         Default_layer_OSKEY_KANA {
             bindings = <
-&kp Q           &kp L         &kp COMMA     &kp U             &kp PERIOD                                                  &kp G         &kp Z  &kp D  &kp J  &kp B
-&kp F           &kp V         &kp I         &kp A             &kp E       &kp PRINTSCREEN      &kp MINUS                  &kp K         &kp S  &kp T  &kp N  &kp H
-&kp LEFT_SHIFT  &kp X         &kp C         &kp O             &kp SLASH   &kp SEMICOLON        &kp SQT                    &kp M         &kp Y  &kp R  &kp W  &kp P
+&kp Q               &kp L  &kp Y      &kp F  &kp SLASH                                    &kp B  &kp G  &kp Z  &kp D  &kp J
+&kp E               &kp U  &kp I      &kp A  &kp O       &none          &kp SQT          &kp H  &kp K  &kp S  &kp T  &kp N
+&mt LEFT_SHIFT X    &kp V  &kp COMMA  &kp C  &kp PERIOD  &kp SEMICOLON  &kp EQUAL        &kp P  &kp M  &kp R  &kp W  &kp MINUS
 &kp LCTRL       &kp LEFT_WIN  &kp LEFT_ALT  &lt 2 LANGUAGE_2  &kp SPACE   &kp BACKSPACE        &lt_to_layer_0 1 INT_KANA  &kp KP_ENTER                       &to 0
             >;
 
