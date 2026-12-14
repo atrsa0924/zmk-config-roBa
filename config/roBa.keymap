@@ -79,7 +79,7 @@
             display-name = "Okashi";
             bindings = <
 &kp Q               &kp L  &kp Y      &kp F  &kp SLASH                                    &kp B  &kp G  &kp Z  &kp D  &kp J
-&kp E               &kp U  &kp I      &kp A  &kp O       &none          &kp SQT          &kp H  &kp K  &kp S  &kp T  &kp N
+&kp E               &kp U  &kp I      &kp A  &kp O       &lt 5 TAB      &kp SQT          &kp H  &kp K  &kp S  &kp T  &kp N
 &mt LEFT_SHIFT X    &kp V  &kp COMMA  &kp C  &kp PERIOD  &kp SEMICOLON  &kp EQUAL        &kp P  &kp M  &kp R  &kp W  &kp MINUS
 &kp LCTRL       &kp LEFT_WIN  &kp LEFT_ALT  &lt 2 LANGUAGE_2  &kp SPACE   &kp BACKSPACE        &lt_to_layer_0 1 INT_KANA  &kp KP_ENTER                       &to 4
             >;
@@ -146,7 +146,7 @@
             display-name = "Okashi_KANA";
             bindings = <
 &kp Q               &kp L  &kp Y      &kp F  &kp SLASH                                    &kp B  &kp G  &kp Z  &kp D  &kp J
-&kp E               &kp U  &kp I      &kp A  &kp O       &none          &kp SQT          &kp H  &kp K  &kp S  &kp T  &kp N
+&kp E               &kp U  &kp I      &kp A  &kp O       &lt 5 TAB      &kp SQT          &kp H  &kp K  &kp S  &kp T  &kp N
 &mt LEFT_SHIFT X    &kp V  &kp COMMA  &kp C  &kp PERIOD  &kp SEMICOLON  &kp EQUAL        &kp P  &kp M  &kp R  &kp W  &kp MINUS
 &kp LCTRL       &kp LEFT_WIN  &kp LEFT_ALT  &lt 2 LANGUAGE_2  &kp SPACE   &kp BACKSPACE        &lt_to_layer_0 1 INT_KANA  &kp KP_ENTER                       &to 0
             >;
