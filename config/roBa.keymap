@@ -75,7 +75,8 @@
     keymap {
         compatible = "zmk,keymap";
 
-        Default_layer_OSKEY_US {
+        Okashi {
+            display-name = "Okashi";
             bindings = <
 &kp Q               &kp L  &kp Y      &kp F  &kp SLASH                                    &kp B  &kp G  &kp Z  &kp D  &kp J
 &kp E               &kp U  &kp I      &kp A  &kp O       &none          &kp SQT          &kp H  &kp K  &kp S  &kp T  &kp N
@@ -141,7 +142,8 @@
             sensor-bindings = <&inc_dec_kp PAGE_UP PAGE_DOWN>;
         };
 
-        Default_layer_OSKEY_KANA {
+        Okashi_KANA {
+            display-name = "Okashi_KANA";
             bindings = <
 &kp Q               &kp L  &kp Y      &kp F  &kp SLASH                                    &kp B  &kp G  &kp Z  &kp D  &kp J
 &kp E               &kp U  &kp I      &kp A  &kp O       &none          &kp SQT          &kp H  &kp K  &kp S  &kp T  &kp N
